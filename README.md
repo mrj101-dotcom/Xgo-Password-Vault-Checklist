@@ -2,7 +2,7 @@
 
 Step-by-step checklist to set up a real password manager properly. Ticks saved locally.
 
-**Critical safety rule: never enter or store passwords in this app.** It has no password input fields at all — checklist only. Use a real password manager, and never type passwords, passphrases, recovery codes or one-time codes into this page.
+**Critical safety rule: never enter or store passwords in this app.** It has no password input fields at all — checklist only. Use a real password manager, and never type passwords, passphrases, recovery codes or subscription codes into this page.
 
 ## How to use — step by step
 1. Open `index.html` in your browser (works offline, phone-first).
@@ -13,13 +13,13 @@ Step-by-step checklist to set up a real password manager properly. Ticks saved l
 
 ## Honest limits
 - Checklist only — this is **not** a password manager. It cannot create, store, fill, check or recover any password.
-- No password fields, and it never asks for, stores or transmits passwords, passphrases, recovery codes or one-time codes.
+- No password fields, and it never asks for, stores or transmits passwords, passphrases, recovery codes or subscription codes.
 - It cannot tell whether your vault is set up correctly and gives no security guarantee. Follow your password manager's official guidance and go to official sites directly.
 - Single-file app, offline-first, local/offline only: no external scripts, links, CDN or network calls.
 - Progress saves in localStorage in this browser on this device only. No cloud, no account, no tracking in this page. Clearing browser data clears the ticks.
 
 ## Price
-Suggested US$19. By Joel Garland / Xgo.
+Subscription A$20/month. By Joel Garland / Xgo.
 
 ## Permission to code
 Ask first: open an issue, pull request only, at least one approval from moelzy, moelzy merges himself. All Rights Reserved.
@@ -36,3 +36,12 @@ Run `node test.js`.
   4 main steps with numbered boxes and arrows.
 - SpaceX-Watch style pass: spacey nebula 3D rail buttons and a smaller,
   clearer font (15.5px / 15px on small screens), with reduced-motion support.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
