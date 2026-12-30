@@ -26,10 +26,10 @@ has(html, 'lang="en-AU"', 'lang en-AU');
 has(html, '<title>Xgo Password Vault Checklist v1000.0</title>', 'title with v1000.0');
 has(html, 'Xgo Password Vault Checklist', 'project name in html');
 has(html, 'v1000.0', 'version in html');
-has(html, 'US$19', 'US$19 in html');
+has(html, 'A$20/month', 'A$20/month in html');
 has(html, 'Joel Garland', 'Joel Garland in html');
 has(readme, 'Xgo Password Vault Checklist v1000.0', 'readme title');
-has(readme, 'US$19', 'US$19 in readme');
+has(readme, 'A$20/month', 'A$20/month in readme');
 has(readme, 'step by step', 'readme step by step');
 has(html, 'name="viewport"', 'viewport meta (phone-first)');
 has(html, 'Offline-first', 'offline-first badge');
@@ -67,7 +67,8 @@ has(readme, 'no security guarantee', 'readme no guarantee');
 
 // No external anything
 ok(!html.includes('http://'), 'no http URLs');
-ok(!html.includes('https://'), 'no https URLs');
+ok(html.includes('id="xgo-subscribe"') && html.includes('Subscribe with Stripe — A$20/month') && html.includes('Subscribe with PayPal — A$20/month') && !html.includes('Buy Now') && readme.includes('Subscribe with Stripe — A$20/month') && readme.includes('Subscribe with PayPal — A$20/month'), 'subscription-only Stripe+PayPal buttons present');
+ok(!html.replace(/https:\/\/(?:buy\.stripe\.com|checkout\.stripe\.com|www\.paypal\.com)\/[^\s\"'<]+/g,'').includes('https://'), 'no https URLs (Stripe/PayPal subscription allowlisted)');
 ok(!/<script src=/i.test(html), 'no external scripts');
 ok(!/<link(?![^>]*href="data:image\/webp;base64,)[^>]*>/i.test(html), 'no external styles/links (embedded favicon only)');
 ok(!/<img(?![^>]*src="data:image\/webp;base64,)[^>]*>/i.test(html), 'no external images (embedded watermark only)');
@@ -93,7 +94,7 @@ has(html, "classList.add('active')", 'rail active state');
 ['Choose a password manager','Create a strong master passphrase','two-factor authentication',
  'Add accounts in priority order','Recovery codes stored safely offline','Family / emergency access',
  'Regular review','main email','banking','official app store','authenticator app',
- 'never share one-time codes','unique','auto-lock','offline','emergency']
+ 'never share subscription codes','unique','auto-lock','offline','emergency']
  .forEach(p => has(html, p, 'content: ' + p));
 
 // Checkboxes: count, unique ids, labels for summary
